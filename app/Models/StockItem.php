@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class StockItem extends Model
+{
+    protected $table = 'stock_items';
+
+    protected $fillable = ['item', 'on_hand', 'reorder_at', 'bin'];
+
+    protected $casts = [];
+}
